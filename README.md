@@ -29,6 +29,19 @@ A personal finance tracker desktop app to manage income and expenses, with chart
 | bcrypt | Secure password hashing |
 | Tkinter ttk | Table / Treeview |
 
+## 🚀 How to Run
+
+**1. Install dependencies**
+```bash
+pip install customtkinter matplotlib pillow bcrypt
+```
+
+**2. Run the app**
+```bash
+python run.py
+```
+
+> ⚠️ Always use `run.py` to start the app, not `app.py` directly.
 
 ## 📁 Project Structure
 expense-tracker/
